@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+backend/.venv/
+
+# Node
+frontend/node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Generated output
+backend/output/
+
+# IDE
+.vscode/

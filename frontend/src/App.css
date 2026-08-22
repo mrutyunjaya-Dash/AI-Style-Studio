@@ -1,0 +1,567 @@
+.app {
+  min-height: 100vh;
+  background: #f5f5f2;
+  color: #171717;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.header {
+  height: 76px;
+  padding: 0 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #deded9;
+
+  background: rgba(245, 245, 242, 0.92);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #171717;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.brand h1 {
+  margin: 0;
+
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.brand p {
+  margin: 2px 0 0;
+
+  color: #858580;
+  font-size: 12px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #777772;
+  font-size: 12px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #3d9b63;
+}
+
+
+/* ============================================================
+   MAIN
+   ============================================================ */
+
+.main {
+  width: min(1100px, calc(100% - 48px));
+
+  margin: 0 auto;
+
+  padding: 90px 0 120px;
+}
+
+
+/* ============================================================
+   HERO
+   ============================================================ */
+
+.hero {
+  max-width: 720px;
+
+  margin-bottom: 55px;
+}
+
+.eyebrow {
+  color: #858580;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.18em;
+}
+
+.hero h2 {
+  margin: 16px 0;
+
+  font-size: clamp(44px, 6vw, 72px);
+
+  line-height: 0.98;
+
+  letter-spacing: -0.055em;
+}
+
+.hero h2 span {
+  color: #8b8b85;
+}
+
+.hero p {
+  max-width: 520px;
+
+  margin: 0;
+
+  color: #73736e;
+
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* ============================================================
+   WORKSPACE
+   ============================================================ */
+
+.workspace-card {
+  padding: 30px;
+
+  border: 1px solid #deded9;
+  border-radius: 24px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.04);
+}
+
+.workspace-header {
+  margin-bottom: 28px;
+}
+
+.workspace-header h3 {
+  margin: 0 0 6px;
+
+  font-size: 20px;
+}
+
+.workspace-header p {
+  margin: 0;
+
+  color: #858580;
+
+  font-size: 13px;
+}
+
+
+/* ============================================================
+   UPLOAD CARDS
+   ============================================================ */
+
+.upload-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 16px;
+}
+
+.upload-card {
+  min-height: 270px;
+
+  padding: 28px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  border: 1.5px dashed #d3d3ce;
+  border-radius: 18px;
+
+  background: #fafaf8;
+
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.upload-card:hover {
+  border-color: #a9a9a3;
+
+  background: #f7f7f4;
+
+  transform: translateY(-2px);
+}
+
+.upload-icon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 18px;
+
+  border: 1px solid #deded9;
+  border-radius: 15px;
+
+  background: #ffffff;
+
+  color: #666661;
+
+  font-size: 25px;
+}
+
+.upload-card h4 {
+  margin: 0 0 8px;
+
+  font-size: 16px;
+}
+
+.upload-card p {
+  max-width: 240px;
+
+  margin: 0 0 20px;
+
+  color: #898984;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+
+.upload-card button {
+  padding: 10px 16px;
+
+  border: 1px solid #d8d8d3;
+  border-radius: 9px;
+
+  background: #ffffff;
+  color: #252525;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.upload-card button:hover {
+  background: #f0f0ed;
+
+  border-color: #c5c5c0;
+}
+
+
+/* ============================================================
+   ENGINE
+   ============================================================ */
+
+.engine-section {
+  margin-top: 30px;
+}
+
+.engine-section h4 {
+  margin: 0 0 12px;
+
+  color: #666661;
+
+  font-size: 13px;
+}
+
+.engine-options {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+}
+
+.engine-option {
+  padding: 17px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  text-align: left;
+
+  border: 1px solid #deded9;
+  border-radius: 12px;
+
+  background: #fafaf8;
+  color: #30302e;
+
+  cursor: pointer;
+
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.engine-option:hover {
+  border-color: #bcbcb6;
+}
+
+.engine-option.active {
+  border-color: #555550;
+
+  background: #f0f0ec;
+}
+
+.engine-option strong {
+  display: block;
+
+  margin-bottom: 5px;
+
+  font-size: 14px;
+}
+
+.engine-option span {
+  color: #858580;
+
+  font-size: 11px;
+}
+
+.engine-option .check {
+  color: #202020;
+
+  font-size: 15px;
+}
+
+
+/* ============================================================
+   GENERATE BUTTON
+   ============================================================ */
+
+.generate-button {
+  width: 100%;
+
+  margin-top: 28px;
+
+  padding: 16px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #171717;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.generate-button:hover {
+  background: #303030;
+
+  transform: translateY(-1px);
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 700px) {
+
+  .header {
+    padding: 0 20px;
+  }
+
+  .status {
+    display: none;
+  }
+
+  .main {
+    width: min(100% - 28px, 1100px);
+
+    padding-top: 60px;
+  }
+
+  .upload-grid,
+  .engine-options {
+    grid-template-columns: 1fr;
+  }
+
+  .workspace-card {
+    padding: 18px;
+  }
+}
+
+/* ============================================================
+   IMAGE PREVIEW
+   ============================================================ */
+
+.upload-card.has-image {
+  padding: 16px;
+}
+
+.image-preview {
+  width: 100%;
+  height: 210px;
+
+  object-fit: contain;
+
+  margin-bottom: 16px;
+
+  border-radius: 12px;
+
+  background: #eeeeea;
+}
+
+/* ============================================================
+   ENGINE INFORMATION
+   ============================================================ */
+
+.engine-info {
+  margin-top: 18px;
+
+  padding: 16px 18px;
+
+  border: 1px solid #e2e2dd;
+  border-radius: 12px;
+
+  background: #f8f8f5;
+}
+
+.engine-info strong {
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-size: 13px;
+}
+
+.engine-info p {
+  margin: 0;
+
+  color: #777772;
+
+  font-size: 12px;
+
+  line-height: 1.55;
+}
+
+/* ============================================================
+   ERROR
+   ============================================================ */
+
+.error-message {
+  margin-top: 18px;
+  padding: 13px 16px;
+
+  border: 1px solid #e3bcbc;
+  border-radius: 10px;
+
+  background: #fff5f5;
+  color: #a33a3a;
+
+  font-size: 13px;
+}
+
+
+/* ============================================================
+   GENERATE BUTTON - DISABLED
+   ============================================================ */
+
+.generate-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+/* ============================================================
+   RESULT
+   ============================================================ */
+
+.result-section {
+  margin-top: 45px;
+  padding-top: 35px;
+
+  border-top: 1px solid #deded9;
+}
+
+.result-header {
+  margin-bottom: 18px;
+}
+
+.result-header h3 {
+  margin: 7px 0 0;
+
+  font-size: 22px;
+}
+
+
+.result-image-container {
+  overflow: hidden;
+
+  border: 1px solid #deded9;
+  border-radius: 18px;
+
+  background: #f1f1ed;
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+
+.result-image {
+  display: block;
+
+  width: 100%;
+  max-height: 700px;
+
+  object-fit: contain;
+}
+
+
+.download-button {
+  display: inline-block;
+
+  margin-top: 16px;
+  padding: 12px 18px;
+
+  border-radius: 10px;
+
+  background: #171717;
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 650;
+}
+
+
+.download-button:hover {
+  background: #303030;
+}
